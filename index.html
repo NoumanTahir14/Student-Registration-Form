@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Student Registration Form</h1>
+
+  <form action="#" method="post" enctype="multipart/form-data">
+    <h3>Personal Information</h3>
+    <div class="grid">
+      <div>
+        <label>First Name:</label>
+        <input type="text" name="fname" placeholder="Enter First Name" required>
+      </div>
+
+      <div>
+        <label>Last Name:</label>
+        <input type="text" name="lname" placeholder="Enter Last Name" required>
+      </div>
+
+      <div>
+        <label>Student ID:</label>
+        <input type="text" name="studentid" placeholder="e.g. CS2023-001" required>
+      </div>
+
+      <div>
+        <label>Department / Program:</label>
+        <input type="text" name="department" placeholder="Enter your Department" required>
+      </div>
+
+      <div>
+        <label>Year / Semester:</label>
+        <select name="semester" required>
+          <option value="">--Select--</option>
+          <option>1st Semester</option>
+          <option>2nd Semester</option>
+          <option>3rd Semester</option>
+          <option>4th Semester</option>
+          <option>5th Semester</option>
+          <option>6th Semester</option>
+          <option>7th Semester</option>
+          <option>8th Semester</option>
+        </select>
+      </div>
+
+      <div>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+      </div>
+
+      <div class="full-width">
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+      </div>
+    </div>
+
+    <h3>Contact Information</h3>
+    <div class="grid">
+      <div>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="example@university.edu" required>
+      </div>
+
+      <div>
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="+92XXXXXXXXXX" required>
+      </div>
+
+      <div class="full-width">
+        <label>Address:</label>
+        <textarea name="address" rows="3" placeholder="Enter full address" required></textarea>
+      </div>
+    </div>
+
+    <h3>Enrollment Details</h3>
+    <div class="grid">
+      <div class="full-width">
+        <label>Enrollment Type:</label>
+        <input type="radio" name="enrollment" value="Full-time" required> Full-time
+        <input type="radio" name="enrollment" value="Part-time"> Part-time
+      </div>
+
+      <div class="full-width">
+        <label>Courses to Register:</label>
+        <input type="checkbox" name="courses" value="Web Engineering"> Web Engineering
+        <input type="checkbox" name="courses" value="AI"> Artificial Intelligence
+        <input type="checkbox" name="courses" value="DBMS"> Database Systems
+        <input type="checkbox" name="courses" value="OS"> Operating Systems
+      </div>
+
+      <div>
+        <label>Preferred Campus:</label>
+        <input list="campus" name="campus" placeholder="Choose campus">
+        <datalist id="campus">
+          <option value="Main Campus">
+          <option value="City Campus">
+          <option value="North Campus">
+        </datalist>
+      </div>
+
+      <div>
+        <label>Profile Photo:</label>
+        <input type="file" name="photo" accept="image/*" required>
+      </div>
+    </div>
+
+    <h3>Account Security</h3>
+    <div class="grid">
+      <div>
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Minimum 6 characters" pattern=".{6,}" required>
+      </div>
+
+      <div>
+        <label>Confirm Password:</label>
+        <input type="password" name="confirmPassword" placeholder="Re-enter password" pattern=".{6,}" required>
+      </div>
+
+      <div class="full-width">
+        <label><input type="checkbox" required> I agree to the terms and conditions</label>
+      </div>
+    </div>
+
+    <div class="button-group">
+      <button type="submit">Submit</button>
+      <button type="reset" class="reset">Reset</button>
+    </div>
+  </form>
+
+  <footer>
+    © 2025 Department of Computer Science
+  </footer>
+</body>
+</html>
